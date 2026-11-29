@@ -253,7 +253,7 @@
    ]
   }
  ],
- "guncelleme": "2026-11-20",
+ "guncelleme": "2026-11-29",
  "uygulamalar": [
   {
    "id": "com.dagli.crystaldash",
@@ -289,6 +289,13 @@
    "aciklama": "Okul öncesi çocuklar için eğlenceli ve eğitici oyunlar.",
    "tur": "Uygulama",
    "simge": "https://play-lh.googleusercontent.com/UcftxIeJE8h23HhHWxg46veNxaaZbcAP3HBZYPTMd4nvabEOTfedNa1kyH5kLJR_ta_JiAgcVqIZMBsrHXN5Dg=s192-rw"
+  },
+  {
+   "id": "com.dagli.minikakademi.pro",
+   "ad": "Minik Akademi Pro",
+   "aciklama": "Minik Akademi’nin reklamsız, çevrimdışı ücretli sürümü: 18 eğitici oyun ve üç zorluk seviyesi.",
+   "tur": "Uygulama",
+   "simge": "https://play-lh.googleusercontent.com/YYyoOgezg75ZAhtIdNljIvh2TlWs-HP9zDBu03SQNrGgLZ0xvUR7j-L6pIgL38Hi7nXtzVZgDjMTOA2hm0IHVg=s192-rw"
   },
   {
    "id": "com.dagli.minikkasif",
