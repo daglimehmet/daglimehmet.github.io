@@ -32,6 +32,9 @@ html[lang="en"] [data-tr]{display:none}
 html[lang="en"] [data-en]{display:revert}
 .feature{padding:0;overflow:hidden}
 .feature img{display:block;width:100%;height:auto}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+@media (max-width:560px){.shots{grid-template-columns:1fr}}
 @media (max-width:480px){.head{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
@@ -47,6 +50,22 @@ html[lang="en"] [data-en]{display:revert}
 <div class="card feature">
 <span data-tr><img src="feature-tr-1024x500.png" alt="Pist Avcıları Pro" width="1024" height="500"></span>
 <span data-en><img src="feature-en-1024x500.png" alt="Track Hunters Pro" width="1024" height="500"></span>
+</div>
+
+<div class="card">
+<h2><span data-tr>Ekran görüntüleri</span><span data-en>Screenshots</span></h2>
+<div data-tr><div class="shots">
+<img src="tr_01.jpg" alt="Çöl'de dört araç virajda" width="1280" height="720" loading="lazy">
+<img src="tr_03.jpg" alt="Volkan pistinde lav kıyısı" width="1280" height="720" loading="lazy">
+<img src="tr_04.jpg" alt="Eşyalar: kalkan ve füze uyarısı" width="1280" height="720" loading="lazy">
+<img src="tr_08.jpg" alt="Sonuç ekranı: 1. oldun" width="1280" height="720" loading="lazy">
+</div></div>
+<div data-en><div class="shots">
+<img src="en_01.jpg" alt="Four cars cornering in the Desert" width="1280" height="720" loading="lazy">
+<img src="en_03.jpg" alt="Lava edge on a Volcano track" width="1280" height="720" loading="lazy">
+<img src="en_04.jpg" alt="Items: shield and missile warning" width="1280" height="720" loading="lazy">
+<img src="en_08.jpg" alt="Results screen: 1st place" width="1280" height="720" loading="lazy">
+</div></div>
 </div>
 
 <div class="card">
