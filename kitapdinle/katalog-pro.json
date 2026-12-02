@@ -253,7 +253,7 @@
    ]
   }
  ],
- "guncelleme": "2026-11-29",
+ "guncelleme": "2026-12-02",
  "uygulamalar": [
   {
    "id": "com.dagli.crystaldash",
@@ -305,6 +305,13 @@
    "simge": "https://play-lh.googleusercontent.com/GxObfDnDuf4F3zRYRpJbc3q_BIYEyGQH-nQqBLY0VTAkT-HDpmc_9hyQ6vhcAKcwll8lIZM5BiUcEf4Kxyc5qA=s192-rw"
   },
   {
+   "id": "com.dagli.minikkasif.pro",
+   "ad": "Minik Kaşif Pro: Gölge Oyunu",
+   "aciklama": "Minik Kaşif’in reklamsız, çevrimdışı ücretli sürümü: 340 figür ve 7 oyun modu.",
+   "tur": "Uygulama",
+   "simge": "https://play-lh.googleusercontent.com/pcsb/AEecphYvZ0Ks5KUwAbVJsYsDDZdsfQ3HqA3ojwAt7ivYDO910UqBdqHZ0Yjk9G18YwXxjhUO95tMWwAUeA8qd-BZmHoCupMQQHQ=s192-rw"
+  },
+  {
    "id": "com.dagli.akortustasi",
    "ad": "Akort Ustası: Keman Akort",
    "aciklama": "Adım adım rehber, gerçek keman sesi, ibre ve strobe ile keman akordu.",
@@ -324,6 +331,13 @@
    "aciklama": "Önce cevaplar, sonra yüzler: cevaplara dayalı tanışma uygulaması.",
    "tur": "Uygulama",
    "simge": "https://play-lh.googleusercontent.com/XLquPsduSs1OtUMXXsgLTh4ay0h3zmcmoBHQ9xqRkj62nYeS2QNdL471H98AAsEDqjx0MC2XWyaM8s547fMbJg=s192-rw"
+  },
+  {
+   "id": "com.dagli.kitapdinle.pro",
+   "ad": "KitapDinle Pro: Sesli Kitap",
+   "aciklama": "KitapDinle’nin reklamsız ücretli sürümü: internetsiz dinleme, yer imleri ve notlar, yeni kitaplar önce Pro’da.",
+   "tur": "Uygulama",
+   "simge": "https://play-lh.googleusercontent.com/PeCa50p9DrACwGAX7hdN-znqAZKCqawyCnep2fHOWocIAgUN_rw2b4oms2S_7sjKkCKi73Q49xCNzEljUDASLC8=s192-rw"
   }
  ]
 }
