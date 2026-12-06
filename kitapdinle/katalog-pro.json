@@ -251,9 +251,743 @@
      "sure": 384
     }
    ]
+  },
+  {
+   "id": "orhan-veli-siirler",
+   "ad": "Şiirler",
+   "yazar": "Orhan Veli Kanık",
+   "yazarYillari": "1914–1950",
+   "yil": 1950,
+   "tur": "Şiir",
+   "renk": "#3E5A3A",
+   "aciklama": "Garip akımının kurucusu Orhan Veli'den 144 şiir: İstanbul'u Dinliyorum, Bedava, Kitabe-i Seng-i Mezar, Anlatamıyorum, Yol Türküleri, Bayrak ve daha niceleri. Gündelik hayatın sade, esprili ve hüzünlü dili; her şiir ayrı bir bölüm.",
+   "kaynak": "Vikikaynak",
+   "bolumler": [
+    {
+     "ad": "Ağacım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-01.mp3",
+     "sure": 25
+    },
+    {
+     "ad": "Ağaç",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-02.mp3",
+     "sure": 12
+    },
+    {
+     "ad": "Ah! Neydi Benim Gençliğim!",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-03.mp3",
+     "sure": 35
+    },
+    {
+     "ad": "Ahmetler",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-04.mp3",
+     "sure": 8
+    },
+    {
+     "ad": "Ali Rıza ile Ahmedin Hikâyesi",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-05.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Altın Dişlim",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-06.mp3",
+     "sure": 20
+    },
+    {
+     "ad": "Altındağ",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-07.mp3",
+     "sure": 79
+    },
+    {
+     "ad": "Anlatamıyorum",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-08.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Asfalt Üzerine Şiirler",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-09.mp3",
+     "sure": 40
+    },
+    {
+     "ad": "Aşk Resmigeçiti",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-10.mp3",
+     "sure": 155
+    },
+    {
+     "ad": "Ayrılış",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-11.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Baharın İlk Sabahları",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-12.mp3",
+     "sure": 29
+    },
+    {
+     "ad": "Baş Ağrısı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-13.mp3",
+     "sure": 22
+    },
+    {
+     "ad": "Bayrak",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-14.mp3",
+     "sure": 85
+    },
+    {
+     "ad": "Bayram",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-15.mp3",
+     "sure": 24
+    },
+    {
+     "ad": "Bebek Suite'i",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-16.mp3",
+     "sure": 80
+    },
+    {
+     "ad": "Bedava",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-17.mp3",
+     "sure": 27
+    },
+    {
+     "ad": "Ben Orhan Veli",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-18.mp3",
+     "sure": 80
+    },
+    {
+     "ad": "Beyaz Maşlahlı Hanım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-19.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Bir Duyma da Gör",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-20.mp3",
+     "sure": 23
+    },
+    {
+     "ad": "Bir İş Var",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-21.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Bir Roman Kahramanı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-22.mp3",
+     "sure": 25
+    },
+    {
+     "ad": "Bir Şehri Bırakmak",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-23.mp3",
+     "sure": 58
+    },
+    {
+     "ad": "Birdenbire",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-24.mp3",
+     "sure": 39
+    },
+    {
+     "ad": "Bizim Gibi",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-25.mp3",
+     "sure": 21
+    },
+    {
+     "ad": "Buğday",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-26.mp3",
+     "sure": 86
+    },
+    {
+     "ad": "Cânân",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-27.mp3",
+     "sure": 6
+    },
+    {
+     "ad": "Cevap",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-28.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Cımbızlı Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-29.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Çok Şükür",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-30.mp3",
+     "sure": 10
+    },
+    {
+     "ad": "Dağ Başı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-31.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Dalga",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-32.mp3",
+     "sure": 74
+    },
+    {
+     "ad": "Dalgacı Mahmut",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-33.mp3",
+     "sure": 28
+    },
+    {
+     "ad": "Dedikodu",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-34.mp3",
+     "sure": 41
+    },
+    {
+     "ad": "Değil",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-35.mp3",
+     "sure": 21
+    },
+    {
+     "ad": "Deli Eder İnsanı Bu Dünya",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-36.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Delikli Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-37.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Deniz",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-38.mp3",
+     "sure": 30
+    },
+    {
+     "ad": "Deniz Kızı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-39.mp3",
+     "sure": 56
+    },
+    {
+     "ad": "Denizi Özliyenler İçin",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-40.mp3",
+     "sure": 54
+    },
+    {
+     "ad": "Derdim Başka",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-41.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Doğuran Dağ",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-42.mp3",
+     "sure": 38
+    },
+    {
+     "ad": "Edit Almera",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-43.mp3",
+     "sure": 32
+    },
+    {
+     "ad": "Efkârlanırım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-44.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Erol Güney'in Kedisi",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-45.mp3",
+     "sure": 34
+    },
+    {
+     "ad": "Eski Karım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-46.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Eskiler Alıyorum",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-47.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Fena Çocuk",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-48.mp3",
+     "sure": 19
+    },
+    {
+     "ad": "Festival",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-49.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Galata Köprüsü",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-50.mp3",
+     "sure": 50
+    },
+    {
+     "ad": "Gangster",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-51.mp3",
+     "sure": 23
+    },
+    {
+     "ad": "Gelirli Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-52.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Gemilerim",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-53.mp3",
+     "sure": 25
+    },
+    {
+     "ad": "Gemliğe Doğru",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-54.mp3",
+     "sure": 7
+    },
+    {
+     "ad": "Giderayak",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-55.mp3",
+     "sure": 20
+    },
+    {
+     "ad": "Gölgem",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-56.mp3",
+     "sure": 12
+    },
+    {
+     "ad": "Gözlerim",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-57.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Gün Olur",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-58.mp3",
+     "sure": 32
+    },
+    {
+     "ad": "Güzel Havalar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-59.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Harbe Giden",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-60.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Hardalname",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-61.mp3",
+     "sure": 24
+    },
+    {
+     "ad": "Hay-Kay",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-62.mp3",
+     "sure": 7
+    },
+    {
+     "ad": "Hayat Böyle Zaten",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-63.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Hicret",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-64.mp3",
+     "sure": 47
+    },
+    {
+     "ad": "Hoy Lû-Lû",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-65.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Hürriyete Doğru",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-66.mp3",
+     "sure": 63
+    },
+    {
+     "ad": "Illusion",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-67.mp3",
+     "sure": 20
+    },
+    {
+     "ad": "İçerde",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-68.mp3",
+     "sure": 8
+    },
+    {
+     "ad": "İçinde",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-69.mp3",
+     "sure": 14
+    },
+    {
+     "ad": "İçkiye Benzer Bir Şey",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-70.mp3",
+     "sure": 23
+    },
+    {
+     "ad": "İnsanlar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-71.mp3",
+     "sure": 30
+    },
+    {
+     "ad": "İntihar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-72.mp3",
+     "sure": 22
+    },
+    {
+     "ad": "İstanbul İçin",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-73.mp3",
+     "sure": 38
+    },
+    {
+     "ad": "İstanbul Türküsü",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-74.mp3",
+     "sure": 48
+    },
+    {
+     "ad": "İstanbul'u Dinliyorum",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-75.mp3",
+     "sure": 110
+    },
+    {
+     "ad": "İş Olsun Diye",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-76.mp3",
+     "sure": 15
+    },
+    {
+     "ad": "Kapalı Çarşı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-77.mp3",
+     "sure": 39
+    },
+    {
+     "ad": "Karanfil",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-78.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Karmakarışık",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-79.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Karşı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-80.mp3",
+     "sure": 43
+    },
+    {
+     "ad": "Kaside",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-81.mp3",
+     "sure": 14
+    },
+    {
+     "ad": "Keşan",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-82.mp3",
+     "sure": 23
+    },
+    {
+     "ad": "Kızılcık",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-83.mp3",
+     "sure": 15
+    },
+    {
+     "ad": "Kitabe-i Seng-i Mezar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-84.mp3",
+     "sure": 74
+    },
+    {
+     "ad": "Kumrulu Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-85.mp3",
+     "sure": 19
+    },
+    {
+     "ad": "Kuş ve Bulut",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-86.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Kuşlar Yalan Söyler",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-87.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Kuyruklu Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-88.mp3",
+     "sure": 23
+    },
+    {
+     "ad": "Küçük Bir Kalp",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-89.mp3",
+     "sure": 15
+    },
+    {
+     "ad": "Lakırdılarım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-90.mp3",
+     "sure": 29
+    },
+    {
+     "ad": "Macera",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-91.mp3",
+     "sure": 43
+    },
+    {
+     "ad": "Mahzun Durmak",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-92.mp3",
+     "sure": 9
+    },
+    {
+     "ad": "Mangal",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-93.mp3",
+     "sure": 27
+    },
+    {
+     "ad": "Manzara",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-94.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Meyhane",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-95.mp3",
+     "sure": 12
+    },
+    {
+     "ad": "Misafir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-96.mp3",
+     "sure": 25
+    },
+    {
+     "ad": "Montör Sabri",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-97.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Ne Kadar Güzel",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-98.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Oktay'a Mektuplar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-99.mp3",
+     "sure": 55
+    },
+    {
+     "ad": "Ölüme Yakın",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-100.mp3",
+     "sure": 45
+    },
+    {
+     "ad": "Pazar Akşamları",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-101.mp3",
+     "sure": 24
+    },
+    {
+     "ad": "Pırpırlı Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-102.mp3",
+     "sure": 22
+    },
+    {
+     "ad": "Pireli Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-103.mp3",
+     "sure": 55
+    },
+    {
+     "ad": "Quantitatif",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-104.mp3",
+     "sure": 9
+    },
+    {
+     "ad": "Rahat",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-105.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Resimler",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-106.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Robenson",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-107.mp3",
+     "sure": 20
+    },
+    {
+     "ad": "Rönesans",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-108.mp3",
+     "sure": 27
+    },
+    {
+     "ad": "Rubai",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-109.mp3",
+     "sure": 12
+    },
+    {
+     "ad": "Rüya",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-110.mp3",
+     "sure": 12
+    },
+    {
+     "ad": "Sabah",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-111.mp3",
+     "sure": 15
+    },
+    {
+     "ad": "Sabaha Kadar",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-112.mp3",
+     "sure": 36
+    },
+    {
+     "ad": "Saka Kuşu",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-113.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Sakal",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-114.mp3",
+     "sure": 27
+    },
+    {
+     "ad": "Sere Serpe",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-115.mp3",
+     "sure": 21
+    },
+    {
+     "ad": "Sevdaya mı Tutuldum?",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-116.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Seyahat",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-117.mp3",
+     "sure": 11
+    },
+    {
+     "ad": "Seyahat Üstüne Şiirler",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-118.mp3",
+     "sure": 26
+    },
+    {
+     "ad": "Sicilyalı Balıkçı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-119.mp3",
+     "sure": 34
+    },
+    {
+     "ad": "Sizin İçin",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-120.mp3",
+     "sure": 62
+    },
+    {
+     "ad": "Sokakta Giderken",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-121.mp3",
+     "sure": 13
+    },
+    {
+     "ad": "Sol Elim",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-122.mp3",
+     "sure": 10
+    },
+    {
+     "ad": "Soru İşareti",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-123.mp3",
+     "sure": 21
+    },
+    {
+     "ad": "Söz",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-124.mp3",
+     "sure": 14
+    },
+    {
+     "ad": "Sucunun Türküsü",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-125.mp3",
+     "sure": 59
+    },
+    {
+     "ad": "Şaheserim",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-126.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Şanolu Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-127.mp3",
+     "sure": 19
+    },
+    {
+     "ad": "Şehir Haricinde",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-128.mp3",
+     "sure": 19
+    },
+    {
+     "ad": "Şoförün Karısı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-129.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Tahattur",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-130.mp3",
+     "sure": 16
+    },
+    {
+     "ad": "Tenezzüh",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-131.mp3",
+     "sure": 34
+    },
+    {
+     "ad": "Tereyağı",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-132.mp3",
+     "sure": 18
+    },
+    {
+     "ad": "Tren Sesi",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-133.mp3",
+     "sure": 14
+    },
+    {
+     "ad": "Üstüne",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-134.mp3",
+     "sure": 24
+    },
+    {
+     "ad": "Vatan İçin",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-135.mp3",
+     "sure": 7
+    },
+    {
+     "ad": "Veda",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-136.mp3",
+     "sure": 40
+    },
+    {
+     "ad": "Yalnızlık Şiiri",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-137.mp3",
+     "sure": 15
+    },
+    {
+     "ad": "Yaşıyor Musun",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-138.mp3",
+     "sure": 17
+    },
+    {
+     "ad": "Yatağım",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-139.mp3",
+     "sure": 9
+    },
+    {
+     "ad": "Yazısız Mektup",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-140.mp3",
+     "sure": 62
+    },
+    {
+     "ad": "Yokuş",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-141.mp3",
+     "sure": 14
+    },
+    {
+     "ad": "Yol Türküleri",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-142.mp3",
+     "sure": 439
+    },
+    {
+     "ad": "Yolculuk",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-143.mp3",
+     "sure": 45
+    },
+    {
+     "ad": "Zilli Şiir",
+     "url": "https://github.com/daglimehmet/kitapdinle-ses/releases/download/orhan-veli-siirler/orhan-veli-siirler-144.mp3",
+     "sure": 17
+    }
+   ],
+   "ucretsizTarih": "2026-12-27"
   }
  ],
- "guncelleme": "2026-12-02",
+ "guncelleme": "2026-12-06",
  "uygulamalar": [
   {
    "id": "com.dagli.crystaldash",
