@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StoryEar PRO</title>
+<meta name="description" content="StoryEar PRO: yeni başlayanlar için İngilizce hikaye dinleme / English listening stories for Turkish beginners. Mehmet DAĞLI">
+<style>
+:root{--bg:#15131c;--fg:#ece8f5;--muted:#b3acc4;--gold:#b9a6ff;--card:#201d2a;--line:#33303e}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg)}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.top a{color:var(--muted);text-decoration:none;font-size:.9rem}
+.lang button{background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.85rem;padding:4px 10px;cursor:pointer}
+.lang button:first-child{border-radius:6px 0 0 6px}
+.lang button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.lang button.on{color:var(--bg);background:var(--gold);border-color:var(--gold)}
+.head{display:flex;gap:20px;align-items:center;margin-bottom:24px}
+img.icon{width:112px;height:112px;border-radius:24px;flex:none;display:block}
+h1{color:var(--gold);letter-spacing:.04em;margin:0 0 4px;font-size:2rem}
+.sub{color:var(--muted);margin:0}
+.card{background:var(--card);border-radius:12px;padding:20px;margin:0 0 16px}
+h2{font-size:1.05rem;margin:0 0 8px;color:var(--gold)}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 4px}
+a{color:var(--gold)}
+footer{color:var(--muted);font-size:.85rem;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+[data-en]{display:none}
+html[lang="en"] [data-tr]{display:none}
+html[lang="en"] [data-en]{display:revert}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+@media (max-width:560px){.shots{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.head{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="../">← Mehmet DAĞLI</a><div class="lang"><button id="b-tr" type="button">TR</button><button id="b-en" type="button">EN</button></div></div>
+
+<div class="head"><img class="icon" src="simge.png" alt="StoryEar PRO">
+<div><h1>StoryEar PRO</h1>
+<p class="sub"><span data-tr>İngilizce hikayeler · dinle, takip et, kelimeye dokun</span><span data-en>English stories · listen, follow, tap any word</span></p></div></div>
+
+<div class="card">
+<h2><span data-tr>Uygulama</span><span data-en>The app</span></h2>
+<p><span data-tr>StoryEar PRO, İngilizceye yeni başlayanlar için hikaye dinleme uygulamasıdır. Hikayeyi dinlerken okunan kelime ekranda vurgulanır; bilmediğin kelimeye dokununca okuma durur ve Türkçesi çıkar. Bir kez satın alın; reklam yok, abonelik yok.</span><span data-en>StoryEar PRO is a story listening app for Turkish speakers starting English. The word being read is highlighted as you listen; tap any word to pause and see its Turkish meaning. Buy once; no ads, no subscription.</span></p>
+<ul>
+<li><span data-tr>Beş seviye: Çok Basit, Basit, Orta, Yüksek, Çok Yüksek</span><span data-en>Five levels: Very Easy, Easy, Medium, Hard, Very Hard</span></li>
+<li><span data-tr>Çok Basit ve Basit hikayelerde hareketli, renkli resimler</span><span data-en>Animated, colourful pictures in the easiest stories</span></li>
+<li><span data-tr>Ekranda tek paragraf; kaydırarak ya da düğmeyle geç</span><span data-en>One paragraph on screen at a time; swipe or tap to move on</span></li>
+<li><span data-tr>Her paragrafın Türkçe çevirisi bir dokunuşla</span><span data-en>Turkish translation of every paragraph with one tap</span></li>
+<li><span data-tr>Kelimelerim: kaydettiğin kelimeleri dinle ve tekrar et</span><span data-en>My words: listen to and review the words you saved</span></li>
+<li><span data-tr>Seviyeye göre ayarlı hız; 0,5× ile 1,5× arası değiştirilebilir</span><span data-en>Speed tuned to each level, adjustable from 0.5× to 1.5×</span></li>
+<li><span data-tr>İlerleme kaydı: kaldığın yerden devam et</span><span data-en>Progress tracking: continue where you left off</span></li>
+<li><span data-tr>İnternet gerekmez; açık ve koyu görünüm</span><span data-en>Works offline; light and dark themes</span></li>
+</ul>
+</div>
+
+<div class="card">
+<h2><span data-tr>Ekran görüntüleri</span><span data-en>Screenshots</span></h2>
+<div class="shots">
+<img src="ekran1.png" alt="Kitaplık / Library" width="1080" height="2400" loading="lazy">
+<img src="ekran2.png" alt="Dinleme / Listening" width="1080" height="2400" loading="lazy">
+<img src="ekran3.png" alt="Kelime kartı / Word card" width="1080" height="2400" loading="lazy">
+<img src="ekran4.png" alt="Basit seviye / Easy level" width="1080" height="2400" loading="lazy">
+</div>
+</div>
+
+<div class="card">
+<h2><span data-tr>Seslendirme ve veriler</span><span data-en>Narration and data</span></h2>
+<ul>
+<li><span data-tr>Hikayeler yapay ses teknolojisiyle seslendirilmiştir ve uygulamanın içindedir.</span><span data-en>Stories are narrated with synthetic speech and ship inside the app.</span></li>
+<li><span data-tr>Hesap yok, reklam yok, internet izni yok, hiçbir kişisel veri toplanmaz; ilerleme ve kelimeler yalnızca telefonda saklanır.</span><span data-en>No account, no ads, no internet permission, no personal data collected; progress and saved words stay on the phone.</span></li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=com.dagli.storyear.pro"><span data-tr>Google Play'de indir</span><span data-en>Get it on Google Play</span></a></p>
+</div>
+
+<div class="card">
+<h2><span data-tr>Gizlilik</span><span data-en>Privacy</span></h2>
+<p><a href="https://claude.ai/artifact/5AuqZa4UcGgbyvKah3SRYL"><span data-tr>Gizlilik politikası</span><span data-en>Privacy policy</span></a></p>
+</div>
+
+<div class="card">
+<h2><span data-tr>İletişim</span><span data-en>Contact</span></h2>
+<p><a href="mailto:mehmt.dagli@gmail.com">mehmt.dagli@gmail.com</a></p>
+</div>
+
+<footer>© 2026 Mehmet Dagli</footer>
+</main>
+<script>
+(function(){
+var KEY='lang', root=document.documentElement;
+function set(l){ root.lang=l; document.getElementById('b-tr').className=l==='tr'?'on':''; document.getElementById('b-en').className=l==='en'?'on':''; try{localStorage.setItem(KEY,l);}catch(e){} }
+var saved=null; try{saved=localStorage.getItem(KEY);}catch(e){}
+set(saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
+document.getElementById('b-tr').onclick=function(){set('tr');};
+document.getElementById('b-en').onclick=function(){set('en');};
+})();
+</script>
+</body>
+</html>
