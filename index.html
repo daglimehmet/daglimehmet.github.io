@@ -50,10 +50,10 @@ html[lang="en"] [data-en]{display:revert}
 <p class="role">Solo Developer</p>
 
 <div class="stats" aria-label="Uygulama sayısı">
-<div class="total"><b id="n-total">23</b><span><span data-tr>uygulama</span><span data-en>apps</span></span></div>
+<div class="total"><b id="n-total">18</b><span><span data-tr>uygulama</span><span data-en>apps</span></span></div>
 <div class="split">
-<a href="#oyunlar"><span data-tr>Oyun:</span><span data-en>Games:</span> <b id="n-oyun">10</b></a>
-<a href="#uygulamalar"><span data-tr>Uygulama:</span><span data-en>Apps:</span> <b id="n-uyg">13</b></a>
+<a href="#oyunlar"><span data-tr>Oyun:</span><span data-en>Games:</span> <b id="n-oyun">7</b></a>
+<a href="#uygulamalar"><span data-tr>Uygulama:</span><span data-en>Apps:</span> <b id="n-uyg">11</b></a>
 </div>
 </div>
 
@@ -98,7 +98,7 @@ html[lang="en"] [data-en]{display:revert}
 </div>
 </div>
 
-<div class="game">
+<div class="game" data-yakinda>
 <img class="icon" src="raceheads-pro/icon-512.png" alt="RaceHeads Pro">
 <div>
 <h3>RaceHeads Pro</h3>
@@ -122,7 +122,7 @@ html[lang="en"] [data-en]{display:revert}
 </div>
 </div>
 
-<div class="game">
+<div class="game" data-yakinda>
 <img class="icon" src="piril-pro/icon-512.png" alt="Pırıl ve Kristal Kalp Pro">
 <div>
 <h3><span data-tr>Pırıl ve Kristal Kalp Pro</span><span data-en>Piril and the Crystal Heart Pro</span></h3>
@@ -173,7 +173,7 @@ html[lang="en"] [data-en]{display:revert}
 </div>
 </div>
 
-<div class="game">
+<div class="game" data-yakinda>
 <img class="icon" src="leblebi-direnisi-pro/icon-512.png" alt="Leblebi Direnişi Pro">
 <div>
 <h3><span data-tr>Leblebi Direnişi Pro</span><span data-en>Leblebi Resistance Pro</span></h3>
@@ -293,7 +293,7 @@ html[lang="en"] [data-en]{display:revert}
 </div>
 </div>
 
-<div class="game">
+<div class="game" data-yakinda>
 <img class="icon" src="haftanin-sesi-pro/ikon-512.png" alt="Haftanın Sesi Pro">
 <div>
 <h3><span data-tr>Haftanın Sesi Pro</span><span data-en>Haftanın Sesi Pro (Voice of the Week)</span></h3>
@@ -345,7 +345,7 @@ html[lang="en"] [data-en]{display:revert}
 </div>
 </div>
 
-<div class="game">
+<div class="game" data-yakinda>
 <img class="icon" src="storyear-pro/simge.png" alt="StoryEar PRO">
 <div>
 <h3>StoryEar PRO</h3>
@@ -367,7 +367,7 @@ html[lang="en"] [data-en]{display:revert}
 </main>
 <script>
 (function(){
-  var nO=document.querySelectorAll("#oyunlar .game").length, nU=document.querySelectorAll("#uygulamalar .game").length;
+  var nO=document.querySelectorAll("#oyunlar .game:not([data-yakinda])").length, nU=document.querySelectorAll("#uygulamalar .game:not([data-yakinda])").length;
   document.getElementById("n-oyun").textContent=nO; document.getElementById("n-uyg").textContent=nU; document.getElementById("n-total").textContent=nO+nU;
   var KEY='lang', root=document.documentElement;
   function set(l){ root.lang=l; document.getElementById('b-tr').className=l==='tr'?'on':''; document.getElementById('b-en').className=l==='en'?'on':''; try{localStorage.setItem(KEY,l);}catch(e){} }
