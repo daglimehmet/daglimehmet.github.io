@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Only For Genius !</title>
-<meta name="description" content="Only For Genius ! - Düşün. Çöz. Parla. 420+ soru, görsel bulmacalar ve 4 oyun moduyla zekâ oyunu / brain-teaser game. Mehmet DAĞLI">
+<meta name="description" content="Only For Genius ! - Düşün. Çöz. Parla. 420+ soru, 48 bölümlük macera, arkadaşına meydan okuma. Brain teasers, a 48-level adventure and challenges with friends. Mehmet DAĞLI">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Only For Genius !">
+<meta property="og:description" content="Brain teasers, a 48-level adventure and challenges to beat your friends.">
+<meta property="og:url" content="https://daglimehmet.github.io/only-for-genius/">
+<meta property="og:image" content="https://daglimehmet.github.io/only-for-genius/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#0e1011;--fg:#e9e6dc;--muted:#a7a397;--gold:#f2bd45;--card:#181b1d;--line:#2a2e31}
 *{box-sizing:border-box}
@@ -14,8 +20,10 @@ main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
 .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
 .top a{color:var(--muted);text-decoration:none;font-size:.9rem}
 .lang button{background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.85rem;padding:4px 10px;cursor:pointer}
+.lang{display:flex}
+.lang button+button{border-left:0}
 .lang button:first-child{border-radius:6px 0 0 6px}
-.lang button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.lang button:last-child{border-radius:0 6px 6px 0}
 .lang button.on{color:var(--bg);background:var(--gold);border-color:var(--gold)}
 .head{display:flex;gap:20px;align-items:center;margin-bottom:24px}
 svg.icon{width:112px;height:112px;border-radius:24px;flex:none;display:block}
@@ -27,17 +35,22 @@ ul{margin:0 0 12px;padding-left:20px}
 li{margin:0 0 4px}
 a{color:var(--gold)}
 footer{color:var(--muted);font-size:.85rem;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
-[data-en]{display:none}
-html[lang="en"] [data-tr]{display:none}
-html[lang="en"] [data-en]{display:revert}
+span[data-tr],span[data-en],span[data-es],span[data-pt],span[data-de]{display:none}
+html[lang="tr"] span[data-tr],html[lang="en"] span[data-en],html[lang="es"] span[data-es],html[lang="pt"] span[data-pt],html[lang="de"] span[data-de]{display:inline}
 .video{padding:0;overflow:hidden}
 .video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
 @media (max-width:480px){.head{flex-direction:column;align-items:flex-start}}
+.btn{display:inline-block;background:var(--gold);color:var(--bg);font-weight:700;text-decoration:none;border-radius:8px;padding:10px 20px}
+.cta{margin:0 0 24px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:var(--card)}
+@media (max-width:560px){.shots{grid-template-columns:repeat(2,1fr)}}
+.lead{margin:0 0 20px}
 </style>
 </head>
 <body>
 <main>
-<div class="top"><a href="../">← Mehmet DAĞLI</a><div class="lang"><button id="b-tr" type="button">TR</button><button id="b-en" type="button">EN</button></div></div>
+<div class="top"><a href="../">← Mehmet DAĞLI</a><div class="lang" role="group" aria-label="Language"><button data-l="tr" type="button">TR</button><button data-l="en" type="button">EN</button><button data-l="es" type="button">ES</button><button data-l="pt" type="button">PT</button><button data-l="de" type="button">DE</button></div></div>
 
 <div class="head">
 <svg class="icon" viewBox="0 0 108 108" role="img" aria-label="Only For Genius !">
@@ -59,56 +72,67 @@ html[lang="en"] [data-en]{display:revert}
 </svg>
 <div>
 <h1>Only For Genius !</h1>
-<p class="sub"><span data-tr>Düşün. Çöz. Parla. · Zekâ oyunu</span><span data-en>Think. Solve. Shine. · Brain-teaser game</span></p>
+<p class="sub"><span data-tr lang="tr">Düşün. Çöz. Parla. · Zekâ oyunu</span><span data-en lang="en">Think. Solve. Shine. · Brain-teaser game</span><span data-es lang="es">Piensa. Resuelve. Brilla. · Juego de ingenio</span><span data-pt lang="pt">Pense. Resolva. Brilhe. · Jogo de raciocínio</span><span data-de lang="de">Denken. Lösen. Glänzen. · Denkspiel</span></p>
 </div>
 </div>
 
+<p class="lead"><span data-tr lang="tr">Arkadaşından gerçekten daha mı hızlı düşünüyorsun? Testi bitir, bağlantıyı gönder: o da birebir aynı soruları çözsün, sonuçlar karşılaşsın.</span><span data-en lang="en">Do you really think faster than your friends? Finish a test and send the link: they get exactly the same questions, and you compare results.</span><span data-es lang="es">¿De verdad piensas más rápido que tus amigos? Termina un test y envía el enlace: recibirán exactamente las mismas preguntas y así comparan sus resultados.</span><span data-pt lang="pt">Você pensa mesmo mais rápido que seus amigos? Termine um teste e envie o link: eles recebem exatamente as mesmas perguntas e vocês comparam os resultados.</span><span data-de lang="de">Denkst du wirklich schneller als deine Freunde? Beende einen Test und schick den Link: Sie bekommen genau dieselben Fragen und ihr vergleicht eure Ergebnisse.</span></p>
+<p class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.dagli.vaio.onlyforgenius"><span data-tr lang="tr">Google Play'de indir</span><span data-en lang="en">Get it on Google Play</span><span data-es lang="es">Descárgalo en Google Play</span><span data-pt lang="pt">Baixe no Google Play</span><span data-de lang="de">Bei Google Play herunterladen</span></a></p>
+
+<div class="shots"><img data-shot="1" src="shot_en_1.jpg" width="540" height="960" alt="Only For Genius ! 1"><img data-shot="2" src="shot_en_2.jpg" width="540" height="960" alt="Only For Genius ! 2"><img data-shot="3" src="shot_en_3.jpg" width="540" height="960" alt="Only For Genius ! 3"><img data-shot="4" src="shot_en_4.jpg" width="540" height="960" alt="Only For Genius ! 4"></div>
+
+<div class="card">
+<h2><span data-tr lang="tr">6 oyun modu</span><span data-en lang="en">6 game modes</span><span data-es lang="es">6 modos de juego</span><span data-pt lang="pt">6 modos de jogo</span><span data-de lang="de">6 Spielmodi</span></h2>
+<ul>
+<li><span data-tr lang="tr">Macera: 6 dünya, 48 bölüm, her bölümde üç can. Hatasız bitir, 3 yıldızı kap; her dünyanın sonunda Büyük Sınav var</span><span data-en lang="en">Adventure: 6 worlds, 48 levels, three hearts per level. Make no mistakes to earn 3 stars; a Big Exam waits at the end of every world</span><span data-es lang="es">Aventura: 6 mundos, 48 niveles y tres vidas por nivel. Sin fallos consigues 3 estrellas; al final de cada mundo te espera un gran examen</span><span data-pt lang="pt">Aventura: 6 mundos, 48 fases e três vidas por fase. Sem erros, você ganha 3 estrelas; no fim de cada mundo há uma grande prova</span><span data-de lang="de">Abenteuer: 6 Welten, 48 Level, drei Leben pro Level. Ohne Fehler gibt es 3 Sterne; am Ende jeder Welt wartet die große Prüfung</span></li>
+<li><span data-tr lang="tr">Meydan Oku: klasik testini bitir, bağlantıyı yolla; arkadaşın birebir aynı soruları çözer</span><span data-en lang="en">Challenge: finish a classic test and send the link; your friend gets exactly the same questions</span><span data-es lang="es">Reto: termina un test clásico y envía el enlace; tu amigo recibe exactamente las mismas preguntas</span><span data-pt lang="pt">Duelo: termine um teste clássico e envie o link; seu amigo recebe exatamente as mesmas perguntas</span><span data-de lang="de">Duell: Beende einen Klassik-Test und schick den Link; deine Freunde bekommen genau dieselben Fragen</span></li>
+<li><span data-tr lang="tr">Klasik Test: kolaydan zora 15 soru, son soru 2× puanlı</span><span data-en lang="en">Classic Test: 15 questions from easy to hard, the last one for double points</span><span data-es lang="es">Test clásico: 15 preguntas de fácil a difícil; la última vale el doble</span><span data-pt lang="pt">Teste Clássico: 15 perguntas, da fácil à difícil; a última vale o dobro</span><span data-de lang="de">Klassik-Test: 15 Fragen von leicht bis schwer, die letzte zählt doppelt</span></li>
+<li><span data-tr lang="tr">Günlük Meydan Okuma: her gün herkese aynı 10 yeni soru, serini koru</span><span data-en lang="en">Daily Challenge: the same 10 new questions for everyone every day, keep your streak</span><span data-es lang="es">Desafío diario: las mismas 10 preguntas nuevas para todos, cada día; mantén tu racha</span><span data-pt lang="pt">Desafio Diário: as mesmas 10 perguntas novas para todos, todo dia; mantenha sua sequência</span><span data-de lang="de">Tages-Challenge: jeden Tag dieselben 10 neuen Fragen für alle; halte deine Serie</span></li>
+<li><span data-tr lang="tr">Zamana Karşı: 90 saniyede olabildiğince çok doğru</span><span data-en lang="en">Against the Clock: as many correct answers as you can in 90 seconds</span><span data-es lang="es">Contrarreloj: todos los aciertos que puedas en 90 segundos</span><span data-pt lang="pt">Contra o Relógio: o máximo de acertos em 90 segundos</span><span data-de lang="de">Gegen die Uhr: so viele richtige Antworten wie möglich in 90 Sekunden</span></li>
+<li><span data-tr lang="tr">Pratik: konunu seç, acele etmeden çalış</span><span data-en lang="en">Practice: pick a topic and play at your own pace</span><span data-es lang="es">Práctica: elige un tema y juega a tu ritmo</span><span data-pt lang="pt">Treino: escolha um tema e jogue no seu ritmo</span><span data-de lang="de">Üben: Thema wählen und in Ruhe spielen</span></li>
+</ul>
+</div>
+
+<div class="card">
+<h2><span data-tr lang="tr">Zekâ Haritası</span><span data-en lang="en">Mind Map</span><span data-es lang="es">Mapa mental</span><span data-pt lang="pt">Mapa da Mente</span><span data-de lang="de">Denkkarte</span></h2>
+<p><span data-tr lang="tr">Sayı dizileri, işlem kuralları, tablolar, meyve denklemleri, mantık ve görsel sorular: hangisinde güçlüsün? Haritan çözdükçe dolar, haftalık gelişimini gösterir.</span><span data-en lang="en">Number sequences, operation rules, grids, fruit equations, logic and visual puzzles: which is your strongest? The map fills in as you play and shows your weekly progress.</span><span data-es lang="es">Series numéricas, reglas ocultas, tablas, ecuaciones de frutas, lógica y acertijos visuales: ¿cuál es tu punto fuerte? El mapa se completa mientras juegas y muestra tu progreso semanal.</span><span data-pt lang="pt">Sequências, regras, tabelas, equações de frutas, lógica e desafios visuais: qual é o seu ponto forte? O mapa se completa enquanto você joga e mostra seu progresso semanal.</span><span data-de lang="de">Zahlenfolgen, Rechenregeln, Gitter, Obstgleichungen, Logik und Bilderrätsel: Was liegt dir am besten? Die Karte füllt sich beim Spielen und zeigt deinen Fortschritt pro Woche.</span></p>
+</div>
+
 <div class="card video">
-<video controls playsinline preload="metadata" poster="promo-poster.jpg" aria-label="Only For Genius ! tanıtım videosu / promo video">
+<video controls playsinline preload="none" poster="promo-poster.jpg" aria-label="Only For Genius ! video">
 <source src="promo.mp4" type="video/mp4">
 </video>
 </div>
 
 <div class="card">
-<h2><span data-tr>4 oyun modu</span><span data-en>4 game modes</span></h2>
+<h2><span data-tr lang="tr">Sorular</span><span data-en lang="en">Puzzles</span><span data-es lang="es">Preguntas</span><span data-pt lang="pt">Perguntas</span><span data-de lang="de">Rätsel</span></h2>
+<p><span data-tr lang="tr">420'den fazla soru ve sürekli yenisini üreten bulmacalar. Her cevaptan sonra kısa bir açıklama görürsün; eğlenirken öğrenirsin.</span><span data-en lang="en">More than 420 questions, plus puzzles that are generated fresh. You see a short explanation after every answer, so you learn while you play.</span><span data-es lang="es">Más de 420 preguntas y acertijos que se generan de nuevo cada vez. Tras cada respuesta ves una breve explicación: aprendes mientras juegas.</span><span data-pt lang="pt">Mais de 420 perguntas e desafios gerados na hora. Depois de cada resposta há uma explicação curta: você aprende enquanto joga.</span><span data-de lang="de">Über 420 Fragen und immer neu erzeugte Rätsel. Nach jeder Antwort siehst du eine kurze Erklärung und lernst beim Spielen.</span></p>
 <ul>
-<li><span data-tr>Klasik Test: kolaydan zora 15 soru, son soru 2× puanlı Meydan Okuma</span><span data-en>Classic Test: 15 questions from easy to hard, ending with a double-points Challenge</span></li>
-<li><span data-tr>Günlük Meydan Okuma: her gün herkese aynı 10 yeni soru, serini koru</span><span data-en>Daily Challenge: the same 10 new questions for everyone every day, keep your streak</span></li>
-<li><span data-tr>Zamana Karşı: 90 saniyede olabildiğince çok doğru</span><span data-en>Against the Clock: as many correct answers as you can in 90 seconds</span></li>
-<li><span data-tr>Pratik: konunu seç, acele etmeden çalış</span><span data-en>Practice: pick a topic and play at your own pace</span></li>
+<li><span data-tr lang="tr">Sayı dizileri ve gizli işlem kuralları</span><span data-en lang="en">Number sequences and secret operation rules</span><span data-es lang="es">Series numéricas y reglas ocultas</span><span data-pt lang="pt">Sequências numéricas e regras secretas</span><span data-de lang="de">Zahlenfolgen und geheime Rechenregeln</span></li>
+<li><span data-tr lang="tr">Meyve denklemleri, sayı tabloları, sihirli kareler ve piramitler</span><span data-en lang="en">Fruit equations, number grids, magic squares and pyramids</span><span data-es lang="es">Ecuaciones de frutas, tablas de números, cuadrados mágicos y pirámides</span><span data-pt lang="pt">Equações de frutas, tabelas de números, quadrados mágicos e pirâmides</span><span data-de lang="de">Obstgleichungen, Zahlengitter, magische Quadrate und Pyramiden</span></li>
+<li><span data-tr lang="tr">Görsel desenler, ok dizileri, grafikler, saatler ve şekil sayma</span><span data-en lang="en">Visual patterns, arrow sequences, charts, clocks and shape counting</span><span data-es lang="es">Patrones visuales, secuencias de flechas, gráficos, relojes y conteo de figuras</span><span data-pt lang="pt">Padrões visuais, sequências de setas, gráficos, relógios e contagem de figuras</span><span data-de lang="de">Bildmuster, Pfeilfolgen, Diagramme, Uhren und Formen zählen</span></li>
+<li><span data-tr lang="tr">Mantık ve hesap soruları</span><span data-en lang="en">Logic and maths brain teasers</span><span data-es lang="es">Lógica y cálculo</span><span data-pt lang="pt">Lógica e cálculo</span><span data-de lang="de">Logik- und Rechenaufgaben</span></li>
 </ul>
 </div>
 
 <div class="card">
-<h2><span data-tr>Sorular</span><span data-en>Puzzles</span></h2>
-<p><span data-tr>420'den fazla soru ve sınırsız yeni bulmaca üreten üreteçler sayesinde her oyun farklı. Her cevaptan sonra açıklamayı görürsün; eğlenirken öğrenirsin.</span><span data-en>More than 420 questions plus generators that create endless new puzzles, so every game is different. You see an explanation after every answer, so you learn while you play.</span></p>
+<h2><span data-tr lang="tr">İlerlemeni takip et</span><span data-en lang="en">Track your progress</span><span data-es lang="es">Sigue tu progreso</span><span data-pt lang="pt">Acompanhe seu progresso</span><span data-de lang="de">Verfolge deinen Fortschritt</span></h2>
 <ul>
-<li><span data-tr>Sayı dizileri ve gizli işlem kuralları</span><span data-en>Number sequences and secret operation rules</span></li>
-<li><span data-tr>Meyve denklemleri, sayı tabloları, sihirli kareler ve piramitler</span><span data-en>Fruit equations, number grids, magic squares and pyramids</span></li>
-<li><span data-tr>Görsel desen bulmacaları ve ok dizileri</span><span data-en>Visual pattern puzzles and arrow sequences</span></li>
-<li><span data-tr>Grafik okuma, analog saat ve şekil sayma soruları</span><span data-en>Chart reading, analogue clocks and shape counting</span></li>
-<li><span data-tr>Mantık ve hesap soruları</span><span data-en>Logic and maths brain teasers</span></li>
+<li><span data-tr lang="tr">18 rozet, istatistikler, en uzun seri ve rekorlar</span><span data-en lang="en">18 badges, stats, best streak and records</span><span data-es lang="es">18 insignias, estadísticas, mejor racha y récords</span><span data-pt lang="pt">18 medalhas, estatísticas, melhor sequência e recordes</span><span data-de lang="de">18 Abzeichen, Statistiken, längste Serie und Rekorde</span></li>
+<li><span data-tr lang="tr">Google ile girişli Haftalık Skor Tablosu: en iyi 5 Klasik Test oyunun sayılır, birinci Haftanın Zekisi olur</span><span data-en lang="en">Weekly Leaderboard with Google sign-in: your best 5 Classic Test games count, and the top player becomes Genius of the Week</span><span data-es lang="es">Clasificación semanal con inicio de sesión de Google: cuentan tus 5 mejores partidas del test clásico</span><span data-pt lang="pt">Ranking semanal com login do Google: contam seus 5 melhores jogos do Teste Clássico</span><span data-de lang="de">Wochenrangliste mit Google-Anmeldung: Deine 5 besten Klassik-Tests zählen</span></li>
+<li><span data-tr lang="tr">Paylaşılabilir sonuç kartı ve tahmini IQ (yalnızca eğlence içindir, gerçek bir zekâ testi sonucu değildir)</span><span data-en lang="en">Shareable result card and an estimated IQ (just for fun, not the result of a real intelligence test)</span><span data-es lang="es">Tarjeta de resultado para compartir y CI estimado (solo por diversión, no es un test de inteligencia real)</span><span data-pt lang="pt">Cartão de resultado para enviar e QI estimado (só por diversão, não é um teste de inteligência real)</span><span data-de lang="de">Ergebniskarte zum Teilen und geschätzter IQ (nur zum Spaß, kein echter Intelligenztest)</span></li>
+<li><span data-tr lang="tr">Türkçe, İngilizce, İspanyolca, Portekizce ve Almanca</span><span data-en lang="en">English, Spanish, Portuguese, German and Turkish</span><span data-es lang="es">Español, inglés, portugués, alemán y turco</span><span data-pt lang="pt">Português, inglês, espanhol, alemão e turco</span><span data-de lang="de">Deutsch, Englisch, Spanisch, Portugiesisch und Türkisch</span></li>
 </ul>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.dagli.vaio.onlyforgenius"><span data-tr lang="tr">Google Play'de indir</span><span data-en lang="en">Get it on Google Play</span><span data-es lang="es">Descárgalo en Google Play</span><span data-pt lang="pt">Baixe no Google Play</span><span data-de lang="de">Bei Google Play herunterladen</span></a></p>
 </div>
 
 <div class="card">
-<h2><span data-tr>İlerlemeni takip et</span><span data-en>Track your progress</span></h2>
-<ul>
-<li><span data-tr>12 rozet, istatistikler, en uzun seri ve rekorlar</span><span data-en>12 badges, stats, best streak and records</span></li>
-<li><span data-tr>Eğlence amaçlı tahmini IQ puanı</span><span data-en>A just-for-fun estimated IQ score</span></li>
-<li><span data-tr>%50 jokeri ve Google ile girişli Haftalık Skor Tablosu: en iyi 5 Klasik Test oyunun sayılır, haftanın birincisi Haftanın Zekisi olur</span><span data-en>50% joker and a Weekly Leaderboard with Google sign-in: your best 5 Classic Test games count, and the top player becomes Genius of the Week</span></li>
-<li><span data-tr>Uygulama içinden Türkçe / İngilizce dil seçimi</span><span data-en>In-app Turkish / English language switch</span></li>
-</ul>
-<p><a href="https://play.google.com/store/apps/details?id=com.dagli.vaio.onlyforgenius"><span data-tr>Google Play'de indir</span><span data-en>Get it on Google Play</span></a></p>
+<h2><span data-tr lang="tr">Gizlilik</span><span data-en lang="en">Privacy</span><span data-es lang="es">Privacidad</span><span data-pt lang="pt">Privacidade</span><span data-de lang="de">Datenschutz</span></h2>
+<p><a href="https://claude.ai/artifact/PMkaq1PyQdTHjEQJbofE8K"><span data-tr lang="tr">Gizlilik politikası</span><span data-en lang="en">Privacy policy</span><span data-es lang="es">Política de privacidad</span><span data-pt lang="pt">Política de privacidade</span><span data-de lang="de">Datenschutzerklärung</span></a></p>
 </div>
 
 <div class="card">
-<h2><span data-tr>Gizlilik</span><span data-en>Privacy</span></h2>
-<p><a href="https://claude.ai/artifact/PMkaq1PyQdTHjEQJbofE8K"><span data-tr>Gizlilik politikası</span><span data-en>Privacy policy</span></a></p>
-</div>
-
-<div class="card">
-<h2><span data-tr>İletişim</span><span data-en>Contact</span></h2>
+<h2><span data-tr lang="tr">İletişim</span><span data-en lang="en">Contact</span><span data-es lang="es">Contacto</span><span data-pt lang="pt">Contato</span><span data-de lang="de">Kontakt</span></h2>
 <p><a href="mailto:mehmt.dagli@gmail.com">mehmt.dagli@gmail.com</a></p>
 </div>
 
@@ -116,14 +140,19 @@ html[lang="en"] [data-en]{display:revert}
 </main>
 <script>
 (function(){
-  var KEY='lang', root=document.documentElement;
-  function set(l){ root.lang=l; document.getElementById('b-tr').className=l==='tr'?'on':''; document.getElementById('b-en').className=l==='en'?'on':''; try{localStorage.setItem(KEY,l);}catch(e){} }
-  var saved=null; try{saved=localStorage.getItem(KEY);}catch(e){}
-  set(saved || ((navigator.language||'').toLowerCase().indexOf('tr')===0 ? 'tr' : 'en'));
-  document.getElementById('b-tr').onclick=function(){set('tr');};
-  document.getElementById('b-en').onclick=function(){set('en');};
+  /* The other pages only know tr/en, so es/pt/de are kept under a separate key. */
+  var ALL=['tr','en','es','pt','de'], root=document.documentElement;
+  function read(k){ try{return localStorage.getItem(k);}catch(e){return null;} }
+  function show(l){
+    root.lang=l;
+    document.querySelectorAll('.lang button').forEach(function(b){ var on=b.getAttribute('data-l')===l; b.className=on?'on':''; b.setAttribute('aria-pressed',on); });
+    document.querySelectorAll('[data-shot]').forEach(function(i){ i.src='shot_'+l+'_'+i.getAttribute('data-shot')+'.jpg'; });
+  }
+  function save(l){ try{ localStorage.setItem('ofg-lang',l); localStorage.setItem('lang',l==='tr'?'tr':'en'); }catch(e){} }
+  var nav=(navigator.language||'').toLowerCase().slice(0,2), l=read('ofg-lang')||(['es','pt','de'].indexOf(nav)<0&&read('lang'))||nav;
+  show(ALL.indexOf(l)<0?'en':l);
+  document.querySelectorAll('.lang button').forEach(function(b){ b.onclick=function(){ var l=b.getAttribute('data-l'); show(l); save(l); }; });
 })();
 </script>
 </body>
 </html>
-
