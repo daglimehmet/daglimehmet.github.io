@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Only For Genius ! ⚔️</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Aynı soruları çöz, beni geçebilir misin? Same questions: can you beat me?">
+<meta property="og:title" content="⚔️ Only For Genius !">
+<meta property="og:description" content="Aynı soruları çöz, beni geçebilir misin? Same questions: can you beat me?">
+<meta property="og:image" content="https://daglimehmet.github.io/only-for-genius/promo-poster.jpg">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px;color:#fff;text-align:center;
+font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(160deg,#6a11cb,#b621fe 45%,#ff5f6d 80%,#ffa45b)}
+main{width:100%;max-width:440px}
+.e{font-size:64px;line-height:1}
+h1{font-size:1.7rem;line-height:1.25;margin:12px 0 6px;overflow-wrap:anywhere}
+.p{font-size:3rem;font-weight:900;color:#ffe066;line-height:1.1;margin:8px 0}
+p{margin:0 0 20px}
+a.b{display:block;padding:16px;border-radius:16px;font-weight:700;font-size:1.1rem;text-decoration:none;margin:0 0 12px}
+a.y{background:#f1c40f;color:#2c3e50}
+a.g{background:rgba(255,255,255,.22);color:#fff}
+a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+small{display:block;opacity:.9}
+</style>
+</head>
+<body>
+<main>
+<div class="e" aria-hidden="true">⚔️</div>
+<h1 id="h"></h1>
+<div class="p" id="p" hidden></div>
+<p id="t"></p>
+<a class="b y" id="open" href="#"></a>
+<a class="b g" id="store" href="https://play.google.com/store/apps/details?id=com.dagli.vaio.onlyforgenius"></a>
+<small id="n"></small>
+</main>
+<script>
+(function(){
+var T={
+tr:{h:"Bir arkadaşın sana meydan okuyor!",hn:"{0} sana meydan okuyor!",p:"{0} puan",t:"Birebir aynı soruları çöz, daha çok puan topla.",o:"Meydan okumayı aç",s:"Uygulamayı Google Play'den indir",n:"Uygulamayı buradan kurarsan meydan okuma ilk açılışta seni bekler. Only For Genius ! Android telefonlarda çalışır.",x:"Bu bağlantı eksik. Arkadaşından yeniden göndermesini iste."},
+en:{h:"A friend challenges you!",hn:"{0} challenges you!",p:"{0} points",t:"Solve exactly the same questions and score more points.",o:"Open the challenge",s:"Get the app on Google Play",n:"Install it from here and the challenge will be waiting when you first open the app. Only For Genius ! runs on Android phones.",x:"This link is incomplete. Ask your friend to send it again."},
+es:{h:"¡Un amigo te desafía!",hn:"¡{0} te desafía!",p:"{0} puntos",t:"Resuelve exactamente las mismas preguntas y consigue más puntos.",o:"Abrir el desafío",s:"Descargar en Google Play",n:"Si instalas la app desde aquí, el desafío te estará esperando al abrirla. Only For Genius ! funciona en teléfonos Android.",x:"Este enlace está incompleto. Pide a tu amigo que lo envíe de nuevo."},
+pt:{h:"Um amigo está desafiando você!",hn:"{0} está desafiando você!",p:"{0} pontos",t:"Resolva exatamente as mesmas perguntas e faça mais pontos.",o:"Abrir o desafio",s:"Baixar no Google Play",n:"Se você instalar o app por aqui, o desafio estará esperando na primeira abertura. Only For Genius ! funciona em celulares Android.",x:"Este link está incompleto. Peça ao seu amigo para enviar de novo."},
+de:{h:"Du wirst herausgefordert!",hn:"{0} fordert dich heraus!",p:"{0} Punkte",t:"Löse genau dieselben Fragen und hol mehr Punkte.",o:"Herausforderung öffnen",s:"Bei Google Play laden",n:"Wenn du die App von hier installierst, wartet die Herausforderung beim ersten Start auf dich. Only For Genius ! läuft auf Android-Handys.",x:"Dieser Link ist unvollständig. Bitte um einen neuen Link."}};
+var l=(navigator.language||"en").slice(0,2).toLowerCase(),s=T[l]||T.en;
+document.documentElement.lang=T[l]?l:"en";
+var $=function(i){return document.getElementById(i)};
+// Veri "#" sonrasında gelir: sunucuya gönderilmez.
+var m=/^([0-9A-Za-z]{20,150})(?:\.(\d{1,4}))?(?:\.([^\s#&\/?]{1,150}))?$/.exec((location.hash.slice(1)||new URLSearchParams(location.search).get("d")||""));
+$("open").textContent=s.o;$("store").textContent=s.s;$("n").textContent=s.n;
+if(!m){$("h").textContent=s.h;$("t").textContent=s.x;$("open").hidden=true;$("open").style.display="none";return;}
+var name="";
+try{name=decodeURIComponent(m[3]||"")}catch(e){}
+if(name.length>16||!/^[\p{L}\p{M}'’ -]+$/u.test(name))name="";
+$("h").textContent=name?s.hn.replace("{0}",name):s.h;
+$("t").textContent=s.t;
+if(m[2]){$("p").hidden=false;$("p").textContent=s.p.replace("{0}",m[2]);}
+var store="https://play.google.com/store/apps/details?id=com.dagli.vaio.onlyforgenius&referrer="+encodeURIComponent("ofgc="+m[1]);
+$("store").href=store;
+var d=m[1]+(m[2]?"."+m[2]:"")+(name?"."+encodeURIComponent(name):"");
+if(/Android/i.test(navigator.userAgent))$("open").href="intent://daglimehmet.github.io/only-for-genius/c/?d="+d+"#Intent;scheme=https;package=com.dagli.vaio.onlyforgenius;S.browser_fallback_url="+encodeURIComponent(store)+";end";
+else $("open").style.display="none";
+})();
+</script>
+</body>
+</html>
